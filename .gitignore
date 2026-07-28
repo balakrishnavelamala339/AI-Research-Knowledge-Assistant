@@ -1,0 +1,17 @@
+venv311/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+data/raw_documents/*
+!data/raw_documents/.gitkeep
+data/vector_db/*
+!data/vector_db/.gitkeep
+data/dataset/*
+!data/dataset/.gitkeep
+models/*.h5
+models/*.pickle
+*.db
+.pytest_cache/
+.DS_Store

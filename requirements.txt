@@ -1,0 +1,16 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.4
+pydantic-settings==2.3.4
+sqlalchemy==2.0.31
+pymupdf
+sentence-transformers==3.0.1
+chromadb==0.5.3
+tensorflow
+scikit-learn==1.5.0
+numpy==1.26.4
+openai==1.35.10
+python-dotenv==1.0.1
+python-multipart==0.0.9
+pytest==8.2.2
+httpx==0.27.0
