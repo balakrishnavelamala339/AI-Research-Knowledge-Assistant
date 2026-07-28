@@ -15,3 +15,4 @@ data/dataset/*
 .DS_Store
 models/*.h5
 models/*.pickle
+!data/raw_documents/*.pdf
